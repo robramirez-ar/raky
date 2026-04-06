@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#121212">
+    <title>Raky Fitness</title>
+    <meta name="description" content="Guía de entrenamiento de musculación y progreso diario">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Raky Fitness</h1>
+        <div class="progress-container">
+            <svg class="progress-ring" width="60" height="60">
+                <circle class="progress-ring__circle progress-ring__circle-bg" stroke-width="4" fill="transparent" r="26" cx="30" cy="30" />
+                <circle class="progress-ring__circle progress-ring__circle-fg" stroke-width="4" fill="transparent" r="26" cx="30" cy="30" id="global-progress" />
+            </svg>
+            <div class="progress-text" id="global-progress-text">0%</div>
+        </div>
+    </header>
+
+    <nav class="day-selector" id="day-selector">
+        <!-- Rendered by JS -->
+    </nav>
+
+    <main class="content">
+        <h2 id="day-title" class="day-title">Selecciona un día</h2>
+        
+        <div class="day-progress-bar-container">
+            <div class="day-progress-bar" id="day-progress-bar"></div>
+        </div>
+
+        <div class="exercise-list" id="exercise-list">
+            <!-- Rendered by JS -->
+            <div class="empty-state">
+                <p>Por favor, pulsa en un día arriba para comenzar tu entrenamiento.</p>
+            </div>
+        </div>
+    </main>
+
+    <div class="toast" id="toast">Ejercicio completado!</div>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
